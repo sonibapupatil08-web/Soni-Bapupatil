@@ -1,0 +1,6 @@
+{
+  "name": "MarketMate AI",
+  "description": "An affordable, easy-to-use AI-powered digital marketing assistant designed for small businesses, local shops, cafés, restaurants, and home-based brands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
